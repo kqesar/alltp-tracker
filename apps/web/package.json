@@ -23,7 +23,7 @@
     "@alltp/pack-smz3": "workspace:*",
     "@alltp/spoiler": "workspace:*",
     "@lichess-org/vosk-browser": "0.0.3",
-    "@tauri-apps/api": "^2.12.5",
+    "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-opener": "^2.7.3",
     "@tauri-apps/plugin-process": "^2.4.0",
     "@tauri-apps/plugin-updater": "^2.14.1",
@@ -35,17 +35,17 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.13",
+    "@testing-library/user-event": "^14.6.14",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/ws": "^8.18.2",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "axe-core": "^4.14.1",
     "fake-indexeddb": "^6.2.8",
-    "vite": "^8.3.8",
-    "ws": "^8.23.0"
+    "vite": "^8.4.1",
+    "ws": "^8.23.1"
   }
 }
