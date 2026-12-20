@@ -287,7 +287,7 @@ jobs:
       # first shard (all build the same commit). The nightly run deploys nothing.
       - name: Upload the site for GitHub Pages
         if: github.ref == 'refs/heads/master' && github.event_name != 'schedule' && matrix.shard == 1
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: apps/web/dist/
 
@@ -388,7 +388,7 @@ jobs:
         run: pnpm --filter @alltp/web build
 
       - name: Upload the site for GitHub Pages
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: apps/web/dist/
 
@@ -468,7 +468,7 @@ jobs:
         run: bash .github/scripts/release-guard.sh
 
       - id: release
-        uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
+        uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
 
   # Starts the build of the installers of a release that was just cut, as a run
   # of its own (desktop-release.yml): it does not hold the master queue for the
